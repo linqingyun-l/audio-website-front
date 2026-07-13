@@ -1,0 +1,99 @@
+/* ==========================================================================
+   Admin Dashboard Styles
+   ========================================================================== */
+
+/* Design Tokens */
+:root {
+  /* Brand - Bilibili Blue */
+  --color-primary: #00a1d6;
+  --color-primary-hover: #23ade5;
+  --color-primary-active: #0088b0;
+  --color-primary-muted: rgba(0, 161, 214, 0.15);
+
+  /* Status Colors */
+  --color-success: #34C759;
+  --color-warning: #FFA500;
+  --color-error: #FF3B30;
+  --color-info: #00a1d6;
+
+  /* Background */
+  --bg-primary: #FFFFFF;
+  --bg-secondary: #F4F4F5;
+  --bg-card: #FFFFFF;
+  --bg-elevated: #FAFAFA;
+
+  /* Text */
+  --text-primary: #18191C;
+  --text-secondary: #61666D;
+  --text-disabled: #B8B8B8;
+
+  /* Border */
+  --border-color: #E3E5E7;
+  --border-hover: #CAD0D7;
+
+  /* Spacing */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-6: 24px;
+  --space-8: 32px;
+
+  /* Border Radius */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+
+  /* Font */
+  --font-size-sm: 13px;
+  --font-size-base: 14px;
+  --font-size-lg: 16px;
+
+  /* Shadows */
+  --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.08);
+  --shadow-md: 0 4px 16px rgba(0, 0, 0, 0.12);
+
+  /* Layout */
+  --sidebar-width: 220px;
+  --header-height: 56px;
+}
+
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 14px;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  font-family: "PingFang SC", "Microsoft YaHei", -apple-system, sans-serif;
+  font-size: var(--font-size-base);
+  line-height: 1.5;
+  color: var(--text-primary);
+  background-color: var(--bg-secondary);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border-color);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--border-hover);
+}
